@@ -1,0 +1,12 @@
+.env
+*.log
+
+# Local database/data exports.
+data/
+backups/
+
+# Node/frontend outputs.
+node_modules/
+build/
+dist/
+coverage/
